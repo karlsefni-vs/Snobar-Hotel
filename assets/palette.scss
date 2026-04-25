@@ -1,0 +1,47 @@
+/* Pastel Mint Garden - https://coolors.co/d7fff1-aafcb8-8cd790-77af9c-285943 */
+
+/* CSS HEX */
+--frozen-water: #d7fff1ff;
+--light-green: #aafcb8ff;
+--light-green-2: #8cd790ff;
+--muted-teal: #77af9cff;
+--emerald-depths: #285943ff;
+
+/* CSS HSL */
+--frozen-water: hsla(159, 100%, 92%, 1);
+--light-green: hsla(130, 93%, 83%, 1);
+--light-green-2: hsla(123, 48%, 70%, 1);
+--muted-teal: hsla(160, 26%, 58%, 1);
+--emerald-depths: hsla(153, 38%, 25%, 1);
+
+/* SCSS HEX */
+$frozen-water: #d7fff1ff;
+$light-green: #aafcb8ff;
+$light-green-2: #8cd790ff;
+$muted-teal: #77af9cff;
+$emerald-depths: #285943ff;
+
+/* SCSS HSL */
+$frozen-water: hsla(159, 100%, 92%, 1);
+$light-green: hsla(130, 93%, 83%, 1);
+$light-green-2: hsla(123, 48%, 70%, 1);
+$muted-teal: hsla(160, 26%, 58%, 1);
+$emerald-depths: hsla(153, 38%, 25%, 1);
+
+/* SCSS RGB */
+$frozen-water: rgba(215, 255, 241, 1);
+$light-green: rgba(170, 252, 184, 1);
+$light-green-2: rgba(140, 215, 144, 1);
+$muted-teal: rgba(119, 175, 156, 1);
+$emerald-depths: rgba(40, 89, 67, 1);
+
+/* SCSS Gradient */
+$gradient-top: linear-gradient(0deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-right: linear-gradient(90deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-bottom: linear-gradient(180deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-left: linear-gradient(270deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-top-right: linear-gradient(45deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-bottom-right: linear-gradient(135deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-top-left: linear-gradient(225deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-bottom-left: linear-gradient(315deg, #d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
+$gradient-radial: radial-gradient(#d7fff1ff, #aafcb8ff, #8cd790ff, #77af9cff, #285943ff);
